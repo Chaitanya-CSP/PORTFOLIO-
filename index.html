@@ -27,11 +27,8 @@
   --transition:0.4s cubic-bezier(0.25,0.46,0.45,0.94);
 }
 html{scroll-behavior:smooth}
-body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;cursor:none}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden}
 h1,h2,h3,h4,h5{font-family:'Poppins',sans-serif}
-.cursor-dot{width:8px;height:8px;background:var(--orange);border-radius:50%;position:fixed;top:0;left:0;pointer-events:none;z-index:9999;transform:translate(-50%,-50%)}
-.cursor-ring{width:36px;height:36px;border:1.5px solid rgba(255,107,0,0.6);border-radius:50%;position:fixed;top:0;left:0;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width 0.3s,height 0.3s,border-color 0.3s}
-.cursor-ring.hovered{width:52px;height:52px;border-color:var(--orange)}
 ::-webkit-scrollbar{width:4px}
 ::-webkit-scrollbar-track{background:var(--bg)}
 ::-webkit-scrollbar-thumb{background:var(--orange);border-radius:2px}
@@ -256,9 +253,6 @@ footer{padding:36px 80px;border-top:1px solid rgba(255,255,255,0.06);display:fle
 </style>
 </head>
 <body>
-
-<div class="cursor-dot" id="cursorDot"></div>
-<div class="cursor-ring" id="cursorRing"></div>
 
 <!-- MOBILE MENU -->
 <div class="mobile-menu" id="mobileMenu">
@@ -1420,22 +1414,6 @@ function downloadResume(e) {
   link.download = 'V_Chaitanya_Resume.pdf';
   link.click();
 }
-
-// ─── CURSOR ───
-const dot = document.getElementById('cursorDot');
-const ring = document.getElementById('cursorRing');
-let mx=0,my=0,rx=0,ry=0;
-document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;});
-(function animateCursor(){
-  dot.style.left=mx+'px';dot.style.top=my+'px';
-  rx+=(mx-rx)*0.12;ry+=(my-ry)*0.12;
-  ring.style.left=rx+'px';ring.style.top=ry+'px';
-  requestAnimationFrame(animateCursor);
-})();
-document.querySelectorAll('a,button,.skill-card,.tl-item').forEach(el=>{
-  el.addEventListener('mouseenter',()=>ring.classList.add('hovered'));
-  el.addEventListener('mouseleave',()=>ring.classList.remove('hovered'));
-});
 
 // ─── NAVBAR ───
 const navbar=document.getElementById('navbar');
