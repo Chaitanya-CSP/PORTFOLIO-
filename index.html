@@ -250,6 +250,11 @@ footer{padding:36px 80px;border-top:1px solid rgba(255,255,255,0.06);display:fle
   .contact-links{flex-direction:column;align-items:center}
   .hero-btns{flex-direction:column}.btn-primary,.btn-secondary{justify-content:center}
 }
+
+.project-image-frame{width:100%;height:100%;min-height:360px;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;overflow:hidden;backdrop-filter:none!important}
+.project-image-frame img{display:block;width:100%;height:100%;min-height:360px;object-fit:cover;transition:transform .6s ease}
+.featured-project:hover .project-image-frame img{transform:scale(1.035)}
+@media(max-width:768px){.project-image-frame,.project-image-frame img{min-height:240px}}
 </style>
 </head>
 <body>
@@ -728,19 +733,7 @@ footer{padding:36px 80px;border-top:1px solid rgba(255,255,255,0.06);display:fle
 
     <div class="featured-project reveal">
       <div class="project-visual">
-        <div class="project-visual-inner">
-          <div class="project-mock-bar"><div class="mock-dot"></div><div class="mock-dot"></div><div class="mock-dot"></div></div>
-          <div class="mock-url">Web platform</div>
-          <div class="mock-hero">
-            <div class="mock-hero-text1"></div><div class="mock-hero-text2"></div><div class="mock-hero-text3"></div>
-            <span class="mock-hero-btn">MyPolicy</span>
-          </div>
-          <div class="mock-cards">
-            <div class="mock-card"><div class="mock-card-icon"></div><div class="mock-card-line"></div><div class="mock-card-line"></div></div>
-            <div class="mock-card"><div class="mock-card-icon"></div><div class="mock-card-line"></div><div class="mock-card-line"></div></div>
-          </div>
-        </div>
-      </div>
+        <div class="project-visual-inner project-image-frame"><img src="/project-previews/mypolicy.svg" alt="Illustrative preview for MyPolicy" loading="lazy"></div>
       <div class="project-info">
         <div class="project-number">01 / Web platform</div>
         <h3 class="project-name">MyPolicy</h3>
@@ -755,19 +748,7 @@ footer{padding:36px 80px;border-top:1px solid rgba(255,255,255,0.06);display:fle
 
     <div class="featured-project reveal">
       <div class="project-visual">
-        <div class="project-visual-inner">
-          <div class="project-mock-bar"><div class="mock-dot"></div><div class="mock-dot"></div><div class="mock-dot"></div></div>
-          <div class="mock-url">Deployed PoC</div>
-          <div class="mock-hero">
-            <div class="mock-hero-text1"></div><div class="mock-hero-text2"></div><div class="mock-hero-text3"></div>
-            <span class="mock-hero-btn">Sahaaya</span>
-          </div>
-          <div class="mock-cards">
-            <div class="mock-card"><div class="mock-card-icon"></div><div class="mock-card-line"></div><div class="mock-card-line"></div></div>
-            <div class="mock-card"><div class="mock-card-icon"></div><div class="mock-card-line"></div><div class="mock-card-line"></div></div>
-          </div>
-        </div>
-      </div>
+        <div class="project-visual-inner project-image-frame"><img src="/project-previews/sahaaya.svg" alt="Illustrative preview for Sahaaya" loading="lazy"></div>
       <div class="project-info">
         <div class="project-number">02 / Deployed PoC</div>
         <h3 class="project-name">Sahaaya</h3>
@@ -782,19 +763,7 @@ footer{padding:36px 80px;border-top:1px solid rgba(255,255,255,0.06);display:fle
 
     <div class="featured-project reveal">
       <div class="project-visual">
-        <div class="project-visual-inner">
-          <div class="project-mock-bar"><div class="mock-dot"></div><div class="mock-dot"></div><div class="mock-dot"></div></div>
-          <div class="mock-url">Hackathon project</div>
-          <div class="mock-hero">
-            <div class="mock-hero-text1"></div><div class="mock-hero-text2"></div><div class="mock-hero-text3"></div>
-            <span class="mock-hero-btn">MemoryOS</span>
-          </div>
-          <div class="mock-cards">
-            <div class="mock-card"><div class="mock-card-icon"></div><div class="mock-card-line"></div><div class="mock-card-line"></div></div>
-            <div class="mock-card"><div class="mock-card-icon"></div><div class="mock-card-line"></div><div class="mock-card-line"></div></div>
-          </div>
-        </div>
-      </div>
+        <div class="project-visual-inner project-image-frame"><img src="/project-previews/memoryos.svg" alt="Illustrative preview for MemoryOS" loading="lazy"></div>
       <div class="project-info">
         <div class="project-number">03 / Hackathon project</div>
         <h3 class="project-name">MemoryOS</h3>
@@ -809,19 +778,7 @@ footer{padding:36px 80px;border-top:1px solid rgba(255,255,255,0.06);display:fle
 
     <div class="featured-project reveal">
       <div class="project-visual">
-        <div class="project-visual-inner">
-          <div class="project-mock-bar"><div class="mock-dot"></div><div class="mock-dot"></div><div class="mock-dot"></div></div>
-          <div class="mock-url">Project</div>
-          <div class="mock-hero">
-            <div class="mock-hero-text1"></div><div class="mock-hero-text2"></div><div class="mock-hero-text3"></div>
-            <span class="mock-hero-btn">SafetyVerse</span>
-          </div>
-          <div class="mock-cards">
-            <div class="mock-card"><div class="mock-card-icon"></div><div class="mock-card-line"></div><div class="mock-card-line"></div></div>
-            <div class="mock-card"><div class="mock-card-icon"></div><div class="mock-card-line"></div><div class="mock-card-line"></div></div>
-          </div>
-        </div>
-      </div>
+        <div class="project-visual-inner project-image-frame"><img src="/project-previews/safetyverse.svg" alt="Illustrative preview for SafetyVerse" loading="lazy"></div>
       <div class="project-info">
         <div class="project-number">04 / Project</div>
         <h3 class="project-name">SafetyVerse</h3>
@@ -836,19 +793,7 @@ footer{padding:36px 80px;border-top:1px solid rgba(255,255,255,0.06);display:fle
 
     <div class="featured-project reveal">
       <div class="project-visual">
-        <div class="project-visual-inner">
-          <div class="project-mock-bar"><div class="mock-dot"></div><div class="mock-dot"></div><div class="mock-dot"></div></div>
-          <div class="mock-url">In development</div>
-          <div class="mock-hero">
-            <div class="mock-hero-text1"></div><div class="mock-hero-text2"></div><div class="mock-hero-text3"></div>
-            <span class="mock-hero-btn">DAYONE</span>
-          </div>
-          <div class="mock-cards">
-            <div class="mock-card"><div class="mock-card-icon"></div><div class="mock-card-line"></div><div class="mock-card-line"></div></div>
-            <div class="mock-card"><div class="mock-card-icon"></div><div class="mock-card-line"></div><div class="mock-card-line"></div></div>
-          </div>
-        </div>
-      </div>
+        <div class="project-visual-inner project-image-frame"><img src="/project-previews/dayone.svg" alt="Illustrative preview for DAYONE" loading="lazy"></div>
       <div class="project-info">
         <div class="project-number">05 / In development</div>
         <h3 class="project-name">DAYONE</h3>
@@ -863,19 +808,7 @@ footer{padding:36px 80px;border-top:1px solid rgba(255,255,255,0.06);display:fle
 
     <div class="featured-project reveal">
       <div class="project-visual">
-        <div class="project-visual-inner">
-          <div class="project-mock-bar"><div class="mock-dot"></div><div class="mock-dot"></div><div class="mock-dot"></div></div>
-          <div class="mock-url">Working model</div>
-          <div class="mock-hero">
-            <div class="mock-hero-text1"></div><div class="mock-hero-text2"></div><div class="mock-hero-text3"></div>
-            <span class="mock-hero-btn">Soil Moisture Monitoring</span>
-          </div>
-          <div class="mock-cards">
-            <div class="mock-card"><div class="mock-card-icon"></div><div class="mock-card-line"></div><div class="mock-card-line"></div></div>
-            <div class="mock-card"><div class="mock-card-icon"></div><div class="mock-card-line"></div><div class="mock-card-line"></div></div>
-          </div>
-        </div>
-      </div>
+        <div class="project-visual-inner project-image-frame"><img src="/project-previews/soil-monitor.svg" alt="Illustrative preview for Soil Moisture Monitoring" loading="lazy"></div>
       <div class="project-info">
         <div class="project-number">06 / Working model</div>
         <h3 class="project-name">Soil Moisture Monitoring</h3>
